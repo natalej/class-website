@@ -1,40 +1,25 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Projects/Work | Jennifer's Portfolio</title>
-<link rel="stylesheet" href="./style.css">
-<!-- Stylesheet added for consistent page design -->
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="Web-development projects created by Information Technology student Jennifer Natale."><title>Projects | Jennifer Natale</title><link rel="stylesheet" href="style.css"><script src="script.js" defer></script>
 </head>
 <body>
-  <header>
-    <h1>Projects and Work</h1>
-    <nav>
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="projects.html">Projects/Work</a></li>
-        <li><a href="about.html">About/Contact</a></li>
-      </ul>
-    </nav>
-  </header>
-
-  <main>
-    <section>
-      <h2>My Projects</h2>
-      <article>
-        <h3>My First Web Page</h3>
-        <p>A class project where I practiced building a page with HTML.</p>
-      </article>
-      <article>
-        <h3>More Projects</h3>
-        <p>More of my work will be added here.</p>
-      </article>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header"><div class="nav-wrap"><a class="brand" href="index.html" aria-label="Jennifer Natale portfolio home"><span class="brand-mark" aria-hidden="true">JN</span><span>Jennifer Natale</span></a><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav"><span class="sr-only">Open navigation</span><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span></button><nav id="main-nav" class="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="projects.html" aria-current="page">Projects</a><a href="about.html">About &amp; Contact</a></nav></div></header>
+  <main id="main-content">
+    <section class="page-hero" aria-labelledby="projects-title"><p class="eyebrow">My work</p><h1 id="projects-title">Learning by building.</h1><p>Each project represents a new challenge, a new skill, and another step forward in my technology journey.</p></section>
+    <section class="section section-light projects-section" aria-labelledby="project-list-title">
+      <div class="section-heading"><p class="eyebrow dark">Course projects</p><h2 id="project-list-title">A closer look at my progress.</h2></div>
+      <div class="filter-group" aria-label="Filter projects"><button class="filter-button active" type="button" data-filter="all" aria-pressed="true">All</button><button class="filter-button" type="button" data-filter="html" aria-pressed="false">HTML</button><button class="filter-button" type="button" data-filter="design" aria-pressed="false">Responsive Design</button><button class="filter-button" type="button" data-filter="javascript" aria-pressed="false">JavaScript</button></div>
+      <p id="filter-status" class="filter-status" role="status">Showing all 3 projects.</p>
+      <div class="projects-grid">
+        <article class="project-card" data-category="html"><div class="project-card-top project-gradient-one"><span>HTML</span></div><div class="project-card-body"><p class="project-type">Foundation Project</p><h3>My First Semantic Web Page</h3><p>I learned how to build a valid page with meaningful elements, a logical heading order, lists, links, and descriptive alternative text.</p><ul class="tag-list dark-tags" aria-label="Project skills"><li>Semantic HTML</li><li>Page Structure</li><li>Alt Text</li></ul></div></article>
+        <article class="project-card" data-category="design"><div class="project-card-top project-gradient-two"><span>CSS</span></div><div class="project-card-body"><p class="project-type">Design Project</p><h3>Responsive Portfolio Layout</h3><p>I used Grid, Flexbox, fluid sizing, and media queries to create layouts that remain clear and usable from a 320px phone to a large desktop.</p><ul class="tag-list dark-tags" aria-label="Project skills"><li>CSS Grid</li><li>Flexbox</li><li>WCAG Contrast</li></ul></div></article>
+        <article class="project-card" data-category="javascript"><div class="project-card-top project-gradient-three"><span>JS</span></div><div class="project-card-body"><p class="project-type">Interactive Project</p><h3>Accessible JavaScript Features</h3><p>I added project filtering and contact-form validation with helpful messages, keyboard support, and focus management for invalid fields.</p><ul class="tag-list dark-tags" aria-label="Project skills"><li>DOM</li><li>Events</li><li>Validation</li></ul></div></article>
+      </div>
     </section>
+    <section class="process-section" aria-labelledby="process-title"><div class="section-heading"><p class="eyebrow">How I work</p><h2 id="process-title">My process is simple and steady.</h2></div><ol class="process-list"><li><strong>Understand</strong><span>I review the goal and break it into manageable steps.</span></li><li><strong>Build</strong><span>I create the structure first, then add design and interaction.</span></li><li><strong>Test</strong><span>I check different screen sizes, keyboard access, and errors.</span></li><li><strong>Improve</strong><span>I use feedback to make the final result clearer and stronger.</span></li></ol></section>
   </main>
-
-  <footer>
-    <p>Created by Jennifer Natale</p>
-  </footer>
+  <footer class="site-footer"><div class="footer-wrap"><p>&copy; 2026 Jennifer Natale. Built with care and determination.</p><nav aria-label="Footer navigation"><a href="projects.html">Projects</a><a href="about.html#contact">Contact</a></nav></div></footer>
 </body>
 </html>

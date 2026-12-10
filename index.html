@@ -3,53 +3,53 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My First Web Page</title>
-  <link rel="stylesheet" href="./style.css">
+  <meta name="description" content="Portfolio of Jennifer Natale, an Information Technology student building skills in web development and technical problem-solving.">
+  <title>Jennifer Natale | IT Student Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-  <header>
-    <h1>My Journey into Web Development</h1>
-    <p>Welcome to my first web page!</p>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="brand" href="index.html" aria-label="Jennifer Natale portfolio home"><span class="brand-mark" aria-hidden="true">JN</span><span>Jennifer Natale</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav"><span class="sr-only">Open navigation</span><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span></button>
+      <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+        <a href="index.html" aria-current="page">Home</a><a href="projects.html">Projects</a><a href="about.html">About &amp; Contact</a>
+      </nav>
+    </div>
   </header>
-
-  <nav>
-    <ul>
-      <li><a href="index.html">Home</a></li>
-      <li><a href="projects.html">Projects/Work</a></li>
-      <li><a href="about.html">About/Contact</a></li>
-    </ul>
-  </nav>
-
-  <main>
-    <section id="about" class="card">
-      <h2>About Me</h2>
-      <p>I am an Information Technology student learning how websites are built. I am practicing how to organize a page with HTML.</p>
-      <img
-        src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&amp;fit=crop&amp;w=900&amp;q=80"
-        alt="Laptop displaying code on a desk">
+  <main id="main-content">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Information Technology Student</p>
+        <h1 id="hero-title">Building a future in technology, one skill at a time.</h1>
+        <p class="hero-lead">I’m Jennifer Natale, an IT student developing practical skills in web development, accessibility, and technical problem-solving.</p>
+        <div class="button-row"><a class="button button-primary" href="projects.html">Explore my work</a><a class="button button-secondary" href="about.html#contact">Contact me</a></div>
+      </div>
+      <div class="hero-visual" aria-label="Jennifer's current areas of study">
+        <div class="visual-glow" aria-hidden="true"></div>
+        <div class="focus-card focus-card-main"><p class="small-label">Currently learning</p><h2>Web Development</h2><p>HTML · CSS · JavaScript</p></div>
+        <div class="focus-card focus-card-small"><span class="status-dot" aria-hidden="true"></span><p>Growing every day</p></div>
+      </div>
     </section>
-
-    <section id="interests" class="card">
-      <h2>My Interests</h2>
-      <article>
-        <h3>Technology and Learning</h3>
-        <p>I enjoy learning about computers, solving technology problems, and discovering how websites work.</p>
+    <section class="section section-light" aria-labelledby="strengths-title">
+      <div class="section-heading"><p class="eyebrow dark">What I bring</p><h2 id="strengths-title">Curiosity, determination, and a practical mindset.</h2><p>I enjoy understanding how technology works, finding solutions when something goes wrong, and turning new lessons into skills I can use.</p></div>
+      <div class="strength-grid">
+        <article class="strength-card"><span class="icon-box" aria-hidden="true">&lt;/&gt;</span><h3>Web Development</h3><p>Creating organized, responsive websites with semantic HTML, modern CSS, and useful JavaScript.</p></article>
+        <article class="strength-card"><span class="icon-box" aria-hidden="true">Aa</span><h3>Accessibility</h3><p>Designing with clear structure, readable contrast, keyboard access, labels, and meaningful feedback.</p></article>
+        <article class="strength-card"><span class="icon-box" aria-hidden="true">✓</span><h3>Problem-Solving</h3><p>Breaking challenges into smaller steps, testing solutions, and continuing until the work is complete.</p></article>
+      </div>
+    </section>
+    <section class="section featured-work" aria-labelledby="featured-title">
+      <div class="section-heading section-heading-row"><div><p class="eyebrow">Selected work</p><h2 id="featured-title">Projects that show my progress.</h2></div><a class="text-link" href="projects.html">View all projects</a></div>
+      <article class="featured-project">
+        <div class="project-preview" aria-hidden="true"><div class="browser-bar"><span></span><span></span><span></span></div><div class="preview-layout"><div class="preview-copy"><span></span><span></span><span></span></div><div class="preview-card"></div></div></div>
+        <div class="featured-copy"><p class="project-type">Capstone Portfolio</p><h3>Accessible, responsive, and interactive.</h3><p>This portfolio brings together the skills I developed throughout my web-development course, from semantic structure to accessible JavaScript interactions.</p><ul class="tag-list" aria-label="Project skills"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Accessibility</li></ul><a class="text-link" href="projects.html">Read the project details</a></div>
       </article>
     </section>
-
-    <section id="goals" class="card">
-      <h2>My Learning Goals</h2>
-      <p>As I continue learning, I want to:</p>
-      <ul>
-        <li>Write organized HTML</li>
-        <li>Understand how web pages are structured</li>
-        <li>Keep building my technology skills</li>
-      </ul>
-    </section>
+    <section class="cta-section" aria-labelledby="cta-title"><p class="eyebrow">The next chapter</p><h2 id="cta-title">I’m building skills that can grow into a career.</h2><p>Visit my About page to learn more about my goals and the experience I bring to technology.</p><a class="button button-light" href="about.html">More about me</a></section>
   </main>
-
-  <footer>
-    <p>Created by Jennifer for my Web Development class.</p>
-  </footer>
+  <footer class="site-footer"><div class="footer-wrap"><p>&copy; 2026 Jennifer Natale. Built with care and determination.</p><nav aria-label="Footer navigation"><a href="projects.html">Projects</a><a href="about.html#contact">Contact</a></nav></div></footer>
 </body>
 </html>

@@ -1,107 +1,28 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-	<meta charset="UTF-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<title>About/Contact | Jennifer's Portfolio</title>
-	<link rel="stylesheet" href="./style.css">
-	<script src="script.js" defer></script>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="Learn about Information Technology student Jennifer Natale and get in contact."><title>About &amp; Contact | Jennifer Natale</title><link rel="stylesheet" href="style.css"><script src="script.js" defer></script>
 </head>
-
 <body>
-	<header>
-		<h1>About Me</h1>
-
-		<nav aria-label="Main navigation">
-			<ul>
-				<li><a href="index.html">Home</a></li>
-				<li><a href="projects.html">Projects/Work</a></li>
-				<li><a href="about.html" aria-current="page">About/Contact</a></li>
-			</ul>
-		</nav>
-	</header>
-
-	<main>
-		<section>
-			<h2>About Me</h2>
-			<p>
-				I am an Information Technology student learning about web development.
-			</p>
-
-			<button
-				id="more-info-button"
-				type="button"
-				aria-expanded="false"
-				aria-controls="more-info">
-				Show More About Me
-			</button>
-
-			<p id="more-info" hidden>
-				I enjoy learning how websites work, solving technology problems,
-				and improving my HTML, CSS, and JavaScript skills.
-			</p>
-		</section>
-
-		<section>
-			<h2>Contact</h2>
-			<p>Fields marked required must be completed.</p>
-
-			<form id="contact-form" novalidate>
-				<fieldset>
-					<legend>Send me a message</legend>
-
-					<div>
-						<label for="name">Name (required)</label>
-						<input
-							id="name"
-							name="name"
-							type="text"
-							autocomplete="name"
-							aria-describedby="name-error">
-						<span id="name-error" class="form-error" aria-live="polite"></span>
-					</div>
-
-					<div>
-						<label for="email">Email address (required)</label>
-						<input
-							id="email"
-							name="email"
-							type="email"
-							autocomplete="email"
-							aria-describedby="email-error">
-						<span id="email-error" class="form-error" aria-live="polite"></span>
-					</div>
-
-					<div>
-						<label for="subject">Subject (required)</label>
-						<input
-							id="subject"
-							name="subject"
-							type="text"
-							aria-describedby="subject-error">
-						<span id="subject-error" class="form-error" aria-live="polite"></span>
-					</div>
-
-					<div>
-						<label for="message">Message (required)</label>
-						<textarea
-							id="message"
-							name="message"
-							rows="5"
-							aria-describedby="message-error"></textarea>
-						<span id="message-error" class="form-error" aria-live="polite"></span>
-					</div>
-
-					<button type="submit">Send Message</button>
-
-					<p id="form-success" role="status" aria-live="polite"></p>
-				</fieldset>
-			</form>
-		</section>
-	</main>
-
-	<footer>
-		<p>Created by Jennifer Natale</p>
-	</footer>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header"><div class="nav-wrap"><a class="brand" href="index.html" aria-label="Jennifer Natale portfolio home"><span class="brand-mark" aria-hidden="true">JN</span><span>Jennifer Natale</span></a><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav"><span class="sr-only">Open navigation</span><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span></button><nav id="main-nav" class="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="projects.html">Projects</a><a href="about.html" aria-current="page">About &amp; Contact</a></nav></div></header>
+  <main id="main-content">
+    <section class="page-hero about-hero" aria-labelledby="about-title"><p class="eyebrow">My story</p><h1 id="about-title">Determined to keep learning and moving forward.</h1><p>I’m an Information Technology student who believes that growth comes from showing up, asking questions, and continuing even when something is difficult.</p></section>
+    <section class="section section-light about-section" aria-labelledby="who-title">
+        <div class="about-layout"><div><p class="eyebrow dark">Who I am</p><h2 id="who-title">Technology gives me a place to learn, create, and solve problems.</h2></div><div class="about-copy"><p>I am working toward my degree in Information Technology and building experience in web development. I enjoy taking a problem apart, understanding what is happening, and finding a solution that works.</p><p>Balancing college with everyday responsibilities has strengthened my time management, patience, adaptability, and persistence. Those qualities shape how I approach every assignment and every new technical challenge.</p><p>My goal is to continue growing my skills and begin a career where I can help people through technology.</p></div></div>
+      <div class="value-grid"><article><span aria-hidden="true">01</span><h3>Persistent</h3><p>I keep working through challenges and learn from what does not work.</p></article><article><span aria-hidden="true">02</span><h3>Adaptable</h3><p>I can learn new tools, adjust my approach, and stay focused on the goal.</p></article><article><span aria-hidden="true">03</span><h3>People-focused</h3><p>I value clear communication, patience, and creating technology people can use.</p></article></div>
+    </section>
+    <section class="journey-section" aria-labelledby="journey-title"><div class="section-heading"><p class="eyebrow">Where I’m going</p><h2 id="journey-title">Building a strong foundation in IT.</h2><p>My current focus is turning classroom knowledge into practical, job-ready skills.</p></div><div class="skill-list"><div><span>HTML &amp; semantic structure</span><strong>Growing</strong></div><div><span>CSS &amp; responsive design</span><strong>Growing</strong></div><div><span>JavaScript fundamentals</span><strong>Growing</strong></div><div><span>Accessibility &amp; testing</span><strong>Growing</strong></div></div></section>
+    <section id="contact" class="contact-section" aria-labelledby="contact-title">
+      <div class="contact-intro"><p class="eyebrow dark">Get in touch</p><h2 id="contact-title">Let’s start a conversation.</h2><p>Use the form to send a message. Fields marked with an asterisk are required.</p></div>
+      <form id="contact-form" class="contact-form" novalidate>
+        <div class="form-row"><div class="field-group"><label for="name">Name <span aria-hidden="true">*</span></label><input id="name" name="name" type="text" autocomplete="name" required aria-describedby="name-error"><span id="name-error" class="form-error" aria-live="polite"></span></div><div class="field-group"><label for="email">Email <span aria-hidden="true">*</span></label><input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error"><span id="email-error" class="form-error" aria-live="polite"></span></div></div>
+        <div class="field-group"><label for="subject">Subject <span aria-hidden="true">*</span></label><input id="subject" name="subject" type="text" required aria-describedby="subject-error"><span id="subject-error" class="form-error" aria-live="polite"></span></div>
+        <div class="field-group"><label for="message">Message <span aria-hidden="true">*</span></label><textarea id="message" name="message" rows="6" required aria-describedby="message-error"></textarea><span id="message-error" class="form-error" aria-live="polite"></span></div>
+        <button class="button button-primary" type="submit">Check and send message</button><p id="form-success" class="form-success" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="footer-wrap"><p>&copy; 2026 Jennifer Natale. Built with care and determination.</p><nav aria-label="Footer navigation"><a href="projects.html">Projects</a><a href="about.html#contact">Contact</a></nav></div></footer>
 </body>
 </html>

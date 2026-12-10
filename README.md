@@ -1,6 +1,14 @@
-# Jennifer's Portfolio
+# Jennifer Natale — IT Student Portfolio
 
-A responsive portfolio website created for my Web Development class.
+A professional three-page portfolio created for my Web Development capstone. The visual design combines navy, raspberry, cream, and gold to present my work in a style that feels confident, warm, and personal.
+
+## Pages and features
+
+- Home page with a professional introduction, strengths, and featured work
+- Projects page with three detailed examples and an interactive project filter
+- About/Contact page with my story, career goals, and an accessible contact form
+- Responsive layouts for mobile and desktop screens
+- Keyboard-accessible mobile navigation, controls, and form validation
 
 ## Accessibility improvements
 
