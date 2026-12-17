@@ -199,5 +199,5 @@ textarea { resize: vertical; }
     color: #596170;
 }
 .cta-section .eyebrow {
-    color: #ffffff;
-}
+color: #ffffff !important;
+}    
