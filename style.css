@@ -198,3 +198,6 @@ textarea { resize: vertical; }
 .section-light .section-heading > p:last-child {
     color: #596170;
 }
+.cta-section .eyebrow {
+    color: #ffffff;
+}
