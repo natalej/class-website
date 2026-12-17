@@ -185,3 +185,16 @@ textarea { resize: vertical; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; }
 }
+.section-light .section-heading {
+    background-color: #fffaf4;
+    color: #20232a;
+}
+
+.section-light .eyebrow.dark {
+    background-color: #fffaf4;
+    color: #86153d;
+}
+
+.section-light .section-heading > p:last-child {
+    color: #596170;
+}
