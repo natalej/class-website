@@ -204,3 +204,6 @@ color: #ffffff !important;
 .project-card-body .project-type {
     color: #86153d !important;
 }
+#journey-title + p {
+    color: #ffffff !important;
+}
