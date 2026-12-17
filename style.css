@@ -67,7 +67,7 @@ button, input, textarea { font: inherit; }
 .status-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--success); box-shadow: 0 0 0 5px rgba(23,107,58,.15); }
 
 .section { padding: 100px 0; }
-.section-light { position: relative; color: var(--ink); }
+.section-light { position: relative; color: var(--ink); background-color: var(--cream); }
 .section-light::before { content: ""; position: absolute; z-index: -1; top: 0; bottom: 0; left: 50%; width: 100vw; transform: translateX(-50%); background: var(--cream); }
 .section-heading { max-width: 760px; margin-bottom: 45px; }
 .section-heading > p:last-child { color: var(--muted); }
